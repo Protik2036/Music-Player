@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music Player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="player">
+    <h2>Simple Music Player</h2>
+
+    <img src="https://picsum.photos/200" class="cover">
+
+    <h3 id="title">Saiyaara</h3>
+
+    <!-- Only ONE audio tag -->
+    <audio id="audio"></audio>
+
+    <div class="progress-container" id="progressContainer">
+        <div class="progress" id="progress"></div>
+    </div>
+
+    <div class="time">
+        <span id="current">0:00</span>
+        <span id="duration">0:00</span>
+    </div>
+
+    <div class="controls">
+        <button id="prev">⏮</button>
+        <button id="play">▶</button>
+        <button id="next">⏭</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
